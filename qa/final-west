@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+start game 0.6 wall 0.6 (0.0, 43.0) w ROAM h ROAM hits 0 fire 3 fps 2.0
+tell game 0.6 wall 0.6 (0.0, 43.0) w ROAM h ROAM hits 0 fire 3 fps 2.0
+tell game 1.7 wall 1.8 (-2.426996, 39.15728) w SEEN h ROAM hits 0 fire 3 fps 8.0
+tell game 2.8 wall 3.0 (-4.82773, 35.35612) w HUNT h ROAM hits 0 fire 3 fps 7.0
+tell game 3.8 wall 3.9 (-4.511766, 32.27939) w HUNT h TRACK hits 0 fire 2 fps 8.0
+tell game 4.1 wall 4.3 (-5.300495, 31.40733) w RECOIL h TRACK hits 0 fire 2 fps 8.0
+reach game 6.4 wall 6.7 (-10.02774, 23.97676) w RECOIL h TRACK hits 0 fire 2 fps 8.0
+tell game 9.6 wall 9.7 (-21.27783, 21.87029) w ROAM h TRACK hits 0 fire 2 fps 8.0
+tell game 20.2 wall 20.5 (-59.11365, 21.36669) w ROAM h ROAM hits 0 fire 2 fps 9.0
+reach game 22.3 wall 22.7 (-66.31464, 23.03895) w ROAM h ROAM hits 0 fire 2 fps 7.0
+reach game 35.3 wall 36.5 (-67.00732, -23.31038) w ROAM h ROAM hits 0 fire 2 fps 8.0
+tell game 37.6 wall 38.9 (-67.12256, -23.50653) w SEARCH h ROAM hits 0 fire 2 fps 8.0
+tell game 38.4 wall 39.7 (-67.25712, -24.24669) w SEEN h ROAM hits 0 fire 2 fps 8.0
+tell game 39.5 wall 40.9 (-67.40848, -24.24669) w HUNT h ROAM hits 0 fire 2 fps 8.0
+tell game 43.3 wall 44.9 (-64.76181, -35.3788) w RECOIL h ROAM hits 0 fire 1 fps 9.0
+reach game 45.1 wall 46.7 (-67.28552, -42.13583) w RECOIL h ROAM hits 0 fire 1 fps 9.0
+tell game 48.8 wall 50.8 (-54.82381, -47.77113) w ROAM h ROAM hits 0 fire 1 fps 8.0
+reach game 52.9 wall 55.0 (-42.33718, -56.5167) w ROAM h ROAM hits 0 fire 1 fps 10.0
+tell game 54.3 wall 56.5 (-36.73413, -58.47725) w RECOIL h ROAM hits 0 fire 1 fps 9.0
+tell game 58.8 wall 61.4 (-20.74845, -60.4153) w ROAM h ROAM hits 0 fire 1 fps 7.0
+reach game 64.8 wall 67.9 (-0.855741, -69.21873) w ROAM h ROAM hits 0 fire 1 fps 8.0
+result 1 game 66.8 wall 70.0 (-0.757227, -69.42381) w ROAM h ROAM hits 0 fire 1 fps 13.0
+retry title true

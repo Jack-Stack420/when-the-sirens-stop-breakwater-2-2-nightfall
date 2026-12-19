@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+t 0 SEEN d 7.96333312988281 hits 0
+t 2 RECOIL d 8.79484748840332 hits 0
+t 4 RECOIL d 26.2751197814941 hits 0
+t 6 RECOIL d 39.876293182373 hits 0
+t 8 ROAM d 39.8439788818359 hits 0
+t 10 ROAM d 33.3161926269531 hits 0
+t 12 ROAM d 28.2298889160156 hits 0
+hunts 1 escapes 1
+wound false bandage false

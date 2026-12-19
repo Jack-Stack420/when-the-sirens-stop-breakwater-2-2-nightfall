@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+dark landing 0
+depleted 0 active true
+pattern  horn false
+pattern S horn false
+pattern SS horn false
+pattern SSL horn true
+both calls, no flares, horn victory 1
+dark 25 m false
+lit 25 m true

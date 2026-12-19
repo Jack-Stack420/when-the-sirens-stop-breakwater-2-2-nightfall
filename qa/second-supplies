@@ -1,0 +1,39 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+start game 0.6 wall 1.1 (0.0, 43.0) w ROAM h ROAM hits 0 fire 3 fps 5.0
+tell game 0.6 wall 1.1 (0.0, 43.0) w ROAM h ROAM hits 0 fire 3 fps 5.0
+tell game 1.4 wall 2.2 (-0.0, 39.83827) w SEEN h ROAM hits 0 fire 3 fps 5.0
+tell game 2.5 wall 3.8 (-0.0, 35.34235) w HUNT h ROAM hits 0 fire 3 fps 5.0
+tell game 3.1 wall 4.7 (0.723787, 33.20768) w HUNT h TRACK hits 0 fire 2 fps 5.0
+tell game 3.4 wall 5.0 (1.834248, 32.82266) w RECOIL h TRACK hits 0 fire 2 fps 6.0
+reach game 5.7 wall 8.4 (0.376704, 23.90944) w RECOIL h TRACK hits 0 fire 2 fps 6.0
+reach game 7.4 wall 10.8 (8.097782, 23.90903) w RECOIL h TRACK hits 0 fire 4 fps 4.0
+tell game 8.0 wall 11.4 (12.29778, 23.9151) w RECOIL h STRIKE hits 0 fire 4 fps 7.0
+tell game 8.4 wall 12.1 (14.28193, 23.91795) w RECOIL h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.0 wall 12.7 (16.56442, 23.92122) w ROAM h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.1 wall 12.9 (16.97941, 23.92182) w SEEN h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.3 wall 13.0 (17.87857, 23.92311) w SEARCH h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.6 wall 13.3 (18.98523, 23.92469) w SEEN h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.7 wall 13.5 (19.40023, 23.92529) w SEARCH h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.9 wall 13.7 (19.91863, 24.31574) w SEEN h RECOVER hits 1 fire 4 fps 6.0
+tell game 9.9 wall 13.8 (19.93419, 24.38313) w SEEN h TRACK hits 1 fire 4 fps 6.0
+tell game 10.1 wall 14.0 (20.27791, 25.78488) w HUNT h TRACK hits 1 fire 4 fps 6.0
+tell game 10.2 wall 14.1 (20.4325, 26.36462) w SEARCH h TRACK hits 1 fire 4 fps 6.0
+tell game 11.1 wall 15.1 (26.04694, 27.2357) w SEEN h TRACK hits 1 fire 4 fps 7.0
+tell game 11.3 wall 15.3 (26.91719, 27.17307) w HUNT h TRACK hits 1 fire 4 fps 7.0
+tell game 13.0 wall 17.3 (32.88741, 28.5456) w RECOIL h TRACK hits 1 fire 3 fps 7.0
+tell game 18.6 wall 23.8 (51.05415, 28.82702) w ROAM h TRACK hits 1 fire 3 fps 6.0
+tell game 19.0 wall 24.4 (52.01295, 29.3089) w ROAM h ROAM hits 1 fire 3 fps 7.0
+tell game 20.4 wall 25.8 (57.61723, 27.74191) w ROAM h TRACK hits 1 fire 3 fps 7.0
+reach game 24.4 wall 29.9 (70.41035, 25.90434) w ROAM h TRACK hits 1 fire 3 fps 7.0
+tell game 28.6 wall 35.3 (71.4507, 10.53793) w ROAM h ROAM hits 1 fire 3 fps 6.0
+reach game 37.5 wall 44.8 (68.03749, -21.31218) w ROAM h ROAM hits 1 fire 3 fps 9.0
+tell game 37.9 wall 45.1 (67.91836, -21.50599) w ROAM h TRACK hits 1 fire 2 fps 10.0
+reach game 50.6 wall 58.2 (73.4477, 28.8308) w ROAM h TRACK hits 1 fire 2 fps 11.0
+tell game 53.8 wall 61.3 (64.01854, 34.3516) w ROAM h ROAM hits 1 fire 2 fps 8.0
+reach game 68.8 wall 76.9 (29.20568, 64.07036) w ROAM h ROAM hits 1 fire 2 fps 10.0
+result 2 game 68.8 wall 76.9 (29.20568, 64.07036) w ROAM h ROAM hits 1 fire 1 fps 10.0
+retry title true

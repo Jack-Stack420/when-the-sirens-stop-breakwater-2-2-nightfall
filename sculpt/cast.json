@@ -1,0 +1,64 @@
+[
+  {
+    "clip": "intro",
+    "speaker": "Eli",
+    "caption": "Six, it’s Eli. Flood took the dock. I’m on the roof of the stranded launch with two kids. Send a boat from the west horn, or call Flight from the east pump.",
+    "duration_seconds": 10.052,
+    "recommended_caption_seconds": 10.5,
+    "dry": "dry/intro.wav",
+    "radio": "radio_final/intro.wav",
+    "caption_cues": [
+      {
+        "start": 0.0,
+        "end": 2.75,
+        "text": "Six, it’s Eli. Flood took the dock."
+      },
+      {
+        "start": 2.75,
+        "end": 6.1,
+        "text": "I’m on the roof of the stranded launch with two kids."
+      },
+      {
+        "start": 6.1,
+        "end": 10.5,
+        "text": "Send a boat from the west horn, or call Flight from the east pump."
+      }
+    ]
+  },
+  {
+    "clip": "boat",
+    "speaker": "Launch",
+    "caption": "Copy the horn. We’re coming upriver. Sweep the pier light over us so we can reach Eli.",
+    "duration_seconds": 4.732,
+    "recommended_caption_seconds": 5.18,
+    "dry": "dry/boat.wav",
+    "radio": "radio_final/boat.wav"
+  },
+  {
+    "clip": "flight",
+    "speaker": "Flight",
+    "caption": "Flight here. We see the strip lights. Put a flare in the south circle and we’ll lift all three.",
+    "duration_seconds": 4.855,
+    "recommended_caption_seconds": 5.31,
+    "dry": "dry/flight.wav",
+    "radio": "radio_final/flight.wav"
+  },
+  {
+    "clip": "home",
+    "speaker": "Eli",
+    "caption": "Six, it’s Eli. Both kids are safe. Come on home.",
+    "duration_seconds": 3.334,
+    "recommended_caption_seconds": 3.78,
+    "dry": "dry/home.wav",
+    "radio": "radio_final/home.wav"
+  },
+  {
+    "clip": "call",
+    "speaker": "Mimic",
+    "caption": "Hey. Hey, I… I see you. Down by the water.",
+    "duration_seconds": 3.074,
+    "recommended_caption_seconds": 3.52,
+    "dry": "dry/call.wav",
+    "radio": "radio_final/call.wav"
+  }
+]
