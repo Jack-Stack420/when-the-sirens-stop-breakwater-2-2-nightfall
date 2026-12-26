@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ctrl true HUNT
+hits 2 end 3
+ctrl false HUNT
+hits 2 end 3
+cabin sees false
+rock sees false
+soft hunt 0
+walk hunt 6.0
+flare pulled (0.0, 29.0) 2
+empty horn true

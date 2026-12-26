@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Entry true 0
+pause true
+E (2.770957, 20.89621) phase 1 time 60.7000000000006
+01:45   /   ELI   •   LOG     “Hey. Hey, I– I see you. Down by the water.”
+WOODS   SW  227°   /   NO TONES     “Hey. Hey, I– I see you. Down by the water.”
+01:46   /   LOG     Eli boarded rescue launch 2. Radio docked.
+••   DISPATCH     “Six, Eli’s on our boat. Get that thing away from the ferry.
+Use the west test horn.”
+E (-33.48301, 29.40899) phase 2 time 86.2999999999994
+E (-43.32763, 17.10206) phase 5 time 90.5999999999991
+YOUR RADIO IS STILL CALLING FOR HELP.
+R    /    New shift
+Entry true 0
+pause true
+E (2.986103, 20.14677) phase 1 time 95.8999999999988
+01:45   /   ELI   •   LOG     “Hey. Hey, I– I see you. Down by the water.”
+WOODS   SW  226°   /   NO TONES     “Hey. Hey, I– I see you. Down by the water.”
+01:46   /   LOG     Eli boarded rescue launch 2. Radio docked.
+••   DISPATCH     “Six, Eli’s on our boat. Get that thing away from the ferry.
+Use the west test horn.”
+E (-34.14683, 27.81846) phase 2 time 140.099999999996
+E (-142.3972, -108.8088) phase 3 time 257.79999999999
+E (-2.203543, -23.15495) phase 3 time 378.600000000018
+E (148.7136, -87.49256) phase 4 time 563.000000000059
+02:26   /   ALL CREWS ACCOUNTED FOR
+Across the river, it tries the two tones.     R    /    Replay
